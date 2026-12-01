@@ -12,10 +12,8 @@
     formClose: 'Hide the form',
     cards: {
       restaurant: 'WordPress / PHP website built in three days.',
-      'ia-exploration': 'AI project, still exploratory.',
       vocodeur: 'Voice processing in Java, graded 20/20.',
       techspotlight: 'Eco-designed website, group lead.',
-      voiture: 'Team project of four, in progress.'
     },
     closeTerm: 'Close this ad for good',
     term: ['Removing ad... 99%', 'Error 418: never gonna give you up.', 'Click × again to close it for good. Well, if you dare.'],
@@ -42,10 +40,8 @@
     formClose: 'Masquer le formulaire',
     cards: {
       restaurant: 'Site WordPress / PHP réalisé en trois jours.',
-      'ia-exploration': 'Projet d\'IA, encore en exploration.',
       vocodeur: 'Traitement de la voix en Java, noté 20/20.',
       techspotlight: 'Site éco-conçu, référent du groupe.',
-      voiture: 'Projet en équipe de quatre, en cours.'
     },
     closeTerm: 'Fermer définitivement cette annonce',
     term: ['Suppression de l\'annonce... 99 %', 'Erreur 418 : never gonna give you up.', 'Recliquez sur × pour fermer pour de bon. Enfin, si vous osez.'],
@@ -282,6 +278,9 @@
 
   // Titre de section le plus proche avant un élément donné (h2/h3 porteurs d'un id).
   function sectionOf(el) {
+    if (/^H[23]$/.test(el.tagName) && el.id) {
+      return { id: el.id, title: el.textContent.trim() };
+    }
     var node = el;
     while (node && node !== article && node !== document.body) {
       var prev = node.previousElementSibling;
