@@ -96,13 +96,18 @@
 
  @media screen and (width<=560px){#competences~.table-scroll .wikitable{font-size:1rem}#competences~.table-scroll .wikitable tbody td+td{font-size:.875rem;line-height:1.5}}.brand-monogram{width:2.25rem;height:2.25rem;flex:none}
 
-@media(width<=520px){.wordmark{gap:.4rem}.brand-monogram{width:2rem;height:2rem}.wordmark-text{font-size:1.1rem}.wordmark-text small{font-size:.65rem}}.brand-lockup{position:relative;display:block}.brand-logo{display:block;width:12rem;height:auto}.brand-lockup small{position:absolute;left:28%;bottom:0;padding:0;font:400 .7rem/1 var(--sans);color:var(--text-soft);white-space:nowrap}.trace-enlarge::after{content:"";position:absolute;inset:0;border:2px solid transparent;pointer-events:none;transition:border-color .2s ease}.trace-enlarge:hover::after,.trace-enlarge:focus-visible::after{border-color:var(--link)}.trace-enlarge-hint svg{width:1rem;height:1rem;flex:none}
+@media(width<=520px){.wordmark{gap:.4rem}.brand-monogram{width:2rem;height:2rem}.wordmark-text{font-size:1.1rem}.wordmark-text small{font-size:.65rem}}.brand-lockup{position:relative;display:block;transition:transform .2s ease;transform-origin:center}.brand-logo{display:block;width:12rem;height:auto}.brand-lockup small{position:absolute;left:29%;right:0;bottom:0;padding:0;font:400 .7rem/1 var(--sans);color:var(--text-soft);white-space:nowrap;text-align:center}.trace-enlarge::after{content:"";position:absolute;inset:0;border:2px solid transparent;pointer-events:none;transition:border-color .2s ease}.trace-enlarge:hover::after,.trace-enlarge:focus-visible::after{border-color:var(--link)}.trace-enlarge-hint svg{width:1rem;height:1rem;flex:none}
 
 @media(width<=520px){.brand-logo{width:10.3rem}.brand-lockup small{font-size:.65rem}}
 
 @media(hover:none){.trace-enlarge-hint{opacity:1}.trace-enlarge:active::after{border-color:var(--link)}}
 
 @media(width<=820px){.trace-enlarge-hint{opacity:1}}
+
+
+@media(hover:hover){.wordmark:hover .brand-lockup{transform:scale(1.035)}}
+
+@media(prefers-reduced-motion:reduce){.wordmark:hover .brand-lockup{transform:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -436,8 +441,7 @@
 </ul>
 <h2 id="veille">Veille et retours d’expérience</h2>
 <p>Il suit Hacker News pour la technique et Krebs on Security pour la sécurité.</p>
-<h3>Sorties structurées : le format est garanti, pas le contenu <span class="date">(novembre 2026)</span></h3>
-<p>Un JSON valide peut rester faux : au premier essai, le modèle classait tous les avis dans la même catégorie. Il faut décrire les champs, donner des exemples et mesurer la qualité. Ressource : <a href="https://docs.ollama.com/capabilities/structured-outputs" rel="noopener noreferrer" target="_blank">Ollama — sorties structurées</a>.</p>
+
 <h3>Stocker des données d'enfants change les choix techniques <span class="date">(avril 2026)</span></h3>
 <p>Avec des adhérents mineurs, les règles sont fixées dès le départ : aucune donnée médicale, familles cloisonnées et cookie <code>httpOnly</code> pour les sessions de l’administration et des familles. Ressource : <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie" rel="noopener noreferrer" target="_blank">MDN — attributs des cookies</a>.</p>
 <div class="encart-unit encart-texts">
@@ -454,9 +458,9 @@
 <span class="encart-texte-desc">Proxmox, reverse proxy, certificats et réseau maillé. Le seul poste où une erreur se voit tout de suite.</span>
 </a>
 <a class="encart-texte" data-fact="veille" data-slot="text" href="#veille">
-<span class="encart-texte-title">Deux bilans techniques, un par projet</span>
+<span class="encart-texte-title">Protection des données en pratique</span>
 <span class="encart-texte-url">mehdilafay.me › veille</span>
-<span class="encart-texte-desc">Sorties structurées et données de mineurs : deux notes datées.</span>
+<span class="encart-texte-desc">Protection des données de mineurs : retour du stage USPV.</span>
 </a>
 <span aria-hidden="true" class="encart-choices" title="Encart factice — aucune annonce réelle"><svg focusable="false" height="11" viewbox="1 1 11 11" width="11"><path d="M1 1h11L1 12z" fill="#00aecd"></path><circle cx="3.6" cy="3.9" fill="#fff" r=".8"></circle><rect fill="#fff" height="3.9" width="1.4" x="2.9" y="5.5"></rect></svg></span><span class="encart-tools"><button aria-label="Masquer cette annonce" class="encart-close" data-action="encart-close" type="button">×</button></span>
 <span class="visually-hidden">Encart publicitaire factice, sans annonceur.</span>
@@ -605,7 +609,7 @@
 </footer>
 <a aria-label="Revenir en haut de la page" class="to-top" href="#haut" id="to-top">↑</a>
 <p aria-live="polite" class="toast" hidden id="toast" role="status"></p>
-<script defer src="assets/ads.min.js?v=41"></script>
+<script defer src="assets/ads.min.js?v=42"></script>
 <script defer src="assets/app.min.js?v=40"></script>
 <script defer src="assets/portrait-toggle.js"></script>
 <script defer src="assets/trace-viewer.js?v=2"></script></body>
