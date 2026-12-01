@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mehdilafay.me/sitemap.xml
