@@ -23,8 +23,8 @@
 <meta content="Lafay" property="profile:last_name">
 <meta content="summary" name="twitter:card">
 <meta content="#f8f9fa" name="theme-color">
-<link href="assets/img/monogram-ml.svg" rel="icon" type="image/svg+xml">
-<link href="assets/img/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png">
+<link href="assets/img/favicon-64.png?v=3" rel="icon" sizes="64x64" type="image/png">
+<link href="assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png">
 <link as="image" href="assets/img/mehdi-320.webp?v=4" rel="preload" type="image/webp">
 <link as="font" crossorigin href="assets/fonts/inter.woff2" rel="preload" type="font/woff2">
 <link as="font" crossorigin href="assets/fonts/source-serif-4-400.woff2" rel="preload" type="font/woff2">
@@ -76,7 +76,7 @@
 
 @media(width<=820px){.site-head{display:flex;gap:.6rem}.site-head .search{width:auto}.footer-inner{grid-template-columns:1fr;padding-inline:1.5rem}.footer-links{grid-column:1;grid-row:auto;justify-content:flex-start;margin-top:.3rem}}
 
-@media(width<=480px){.site-head{gap:.35rem}.footer-inner{padding-inline:1rem}}.trace-enlarge{position:relative;display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;cursor:zoom-in}.trace-enlarge-hint{position:absolute;right:.5rem;bottom:.5rem;padding:.3rem .6rem;border:1px solid var(--border-light);background:var(--bg);color:var(--link);font:600 .8rem var(--sans);opacity:0}.trace-enlarge:hover .trace-enlarge-hint,.trace-enlarge:focus-visible .trace-enlarge-hint{opacity:1}.trace-viewer{width:min(76rem,calc(100vw - 2rem));max-width:calc(100vw - 2rem);max-height:90dvh;padding:1rem;border:1px solid var(--border);background:var(--bg);color:var(--text)}.trace-viewer::backdrop{background:#000000a6}.trace-viewer-close{position:sticky;top:0;display:block;margin:0 0 1rem auto;padding:.5rem 1rem;border:1px solid var(--border);background:var(--bg);color:var(--link);font:inherit;cursor:pointer;z-index:1}.trace-viewer-content>img,.trace-viewer-content>svg{display:block;width:100%;height:auto}.trace-viewer-content>img{width:auto;max-width:100%;max-height:calc(90dvh - 6rem);margin-inline:auto}.trace-viewer-content pre{padding:1rem;overflow:auto;white-space:pre;font-size:.9rem;line-height:1.6}.project-references{clear:both}
+@media(width<=480px){.site-head{gap:.35rem}.footer-inner{padding-inline:1rem}}.trace-enlarge img{transition:transform .25s ease}.trace-enlarge{position:relative;display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;cursor:zoom-in;overflow:hidden}.trace-enlarge-hint{position:absolute;right:.5rem;bottom:.5rem;border:1px solid var(--border-light);font:600 .8rem var(--sans);opacity:0;z-index:1;display:flex;align-items:center;gap:.45rem;background:var(--bg);border-color:var(--link);color:var(--link);padding:.5rem .7rem;box-shadow:0 1px 5px #00000026}.trace-enlarge:hover .trace-enlarge-hint,.trace-enlarge:focus-visible .trace-enlarge-hint{opacity:1}.trace-viewer{width:min(76rem,calc(100vw - 2rem));max-width:calc(100vw - 2rem);max-height:90dvh;padding:1rem;border:1px solid var(--border);background:var(--bg);color:var(--text)}.trace-viewer::backdrop{background:#000000a6}.trace-viewer-close{position:sticky;top:0;display:block;margin:0 0 1rem auto;padding:.5rem 1rem;border:1px solid var(--border);background:var(--bg);color:var(--link);font:inherit;cursor:pointer;z-index:1}.trace-viewer-content>img,.trace-viewer-content>svg{display:block;width:100%;height:auto}.trace-viewer-content>img{width:auto;max-width:100%;max-height:calc(90dvh - 6rem);margin-inline:auto}.trace-viewer-content pre{padding:1rem;overflow:auto;white-space:pre;font-size:.9rem;line-height:1.6}.project-references{clear:both}
 
 @media(hover:none){.trace-enlarge-hint{opacity:1}}.trace-code-preview{display:block;padding:.7rem .9rem;overflow:auto;border:1px solid var(--border-light);background:var(--bg-soft);font-family:monospace;font-size:.78rem;line-height:1.5;white-space:pre}.encart-wrap.is-terminal{min-height:200px;padding:0;background:#101418}.encart-term{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:.55rem;padding:1.75rem 1rem 1rem;overflow:hidden;color:#d5f5dc;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.76rem;line-height:1.4;text-align:left}.encart-term-line{animation:term-line .01s linear both}.encart-term-line:nth-child(2){animation-delay:.6s}.encart-term-line:nth-child(3){animation-delay:2.4s}.encart-term-line:nth-child(4){animation-delay:3.2s}.encart-term-error{color:#ff8a80}.encart-term-hint{color:#fff}.encart-term-hint::after{content:"";display:inline-block;width:.55em;height:1em;margin-left:.35em;vertical-align:text-bottom;background:currentcolor;animation:term-cursor 1s steps(2,start) infinite}
 
@@ -92,11 +92,18 @@
 
 @media screen and (width>820px){.rail .encart-unit{zoom:.8}.rail .encart-choices svg{width:27.5px;height:27.5px}.rail .encart-close{width:30px;height:30px;font-size:22px;line-height:30px}.encart-inline{max-width:560px}}
 
-@media screen and (width<=820px){:root{--head: 106px;--gutter: 1.25rem}.shell{padding-inline:var(--gutter)}.site-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:2.75rem 2.5rem;align-content:center;gap:.35rem .5rem;padding:0 var(--gutter)}.site-head .burger{grid-area:1 / 1;display:grid;place-items:center;width:2.5rem;height:2.75rem;margin:0 -.4rem 0 -.78rem;padding:0}.site-head .wordmark{grid-area:1 / 2;min-width:0}.site-head .head-cv{grid-area:1 / 3;display:inline-flex;align-items:center;gap:.3rem;min-height:2.25rem;padding:0 .75rem;font-size:.85rem}.site-head .search{grid-area:2 / 1 / 3 / -1;width:100%}.site-head .search input{min-width:0;font-size:1rem}.site-head .search button{min-width:2.75rem}}aside.infobox .infobox-photo img{width:8rem;height:9.475rem;aspect-ratio:320 / 379;object-fit:cover;object-position:center;display:block;margin-inline:auto}
+@media screen and (width<=820px){:root{--head: 106px;--gutter: 1.25rem}.shell{padding-inline:var(--gutter)}.site-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:2.75rem 2.5rem;align-content:center;gap:.35rem .5rem;padding:0 var(--gutter)}.site-head .burger{grid-area:1 / 1;display:grid;place-items:center;width:2.5rem;height:2.75rem;margin:0 -.4rem 0 -.78rem;padding:0}.site-head .wordmark{grid-area:1 / 2;min-width:0}.site-head .head-cv{grid-area:1 / 3;display:inline-flex;align-items:center;gap:.3rem;min-height:2.25rem;padding:0 .75rem;font-size:.85rem}.site-head .search{grid-area:2 / 1 / 3 / -1;width:100%}.site-head .search input{min-width:0;font-size:1rem}.site-head .search button{min-width:2.75rem}}.trace-enlarge:hover img{transform:scale(1.035)}aside.infobox .infobox-photo img{width:8rem;height:9.475rem;aspect-ratio:320 / 379;object-fit:cover;object-position:center;display:block;margin-inline:auto}
 
  @media screen and (width<=560px){#competences~.table-scroll .wikitable{font-size:1rem}#competences~.table-scroll .wikitable tbody td+td{font-size:.875rem;line-height:1.5}}.brand-monogram{width:2.25rem;height:2.25rem;flex:none}
 
-@media(width<=520px){.wordmark{gap:.4rem}.brand-monogram{width:2rem;height:2rem}.wordmark-text{font-size:1.1rem}.wordmark-text small{font-size:.65rem}}</style>
+@media(width<=520px){.wordmark{gap:.4rem}.brand-monogram{width:2rem;height:2rem}.wordmark-text{font-size:1.1rem}.wordmark-text small{font-size:.65rem}}.brand-lockup{display:flex;flex-direction:column;align-items:flex-start;gap:.1rem}.brand-logo{display:block;width:12rem;height:auto}.brand-lockup small{padding-left:3.05rem;font:400 .7rem var(--sans);color:var(--text-soft)}.trace-enlarge::after{content:"";position:absolute;inset:0;border:2px solid transparent;pointer-events:none;transition:border-color .2s ease}.trace-enlarge:hover::after,.trace-enlarge:focus-visible::after{border-color:var(--link)}.trace-enlarge-hint svg{width:1rem;height:1rem;flex:none}
+
+@media(width<=520px){.brand-logo{width:10.3rem}.brand-lockup small{padding-left:2.6rem;font-size:.65rem}}
+
+@media(hover:none){.trace-enlarge-hint{opacity:1}.trace-enlarge:active::after{border-color:var(--link)}}
+
+@media(width<=820px){.trace-enlarge-hint{opacity:1}}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -137,7 +144,7 @@
 <svg aria-hidden="true" focusable="false" height="12" viewbox="0 0 15 12" width="15"><g stroke="currentColor" stroke-linecap="round" stroke-width="1.6"><line x1="0.8" x2="14.2" y1="1.2" y2="1.2"></line><line x1="0.8" x2="14.2" y1="6" y2="6"></line><line x1="0.8" x2="14.2" y1="10.8" y2="10.8"></line></g></svg>
 </button>
 <a class="wordmark" href="#haut">
-<img alt="" class="brand-monogram" height="36" src="assets/img/monogram-ml.svg" width="36"><span class="wordmark-text">Mehdi LAFAY<small>Personal portfolio</small></span>
+<span class="brand-lockup"><img alt="Mehdi Lafay" class="brand-logo" height="153" src="assets/img/logo-05.webp" width="615"><small>Personal portfolio</small></span>
 </a>
 <form class="search" id="search-form" role="search">
 <label class="visually-hidden" for="q">Search the portfolio</label>
@@ -145,7 +152,7 @@
 <button aria-label="Search" type="submit"><svg aria-hidden="true" focusable="false" height="15" viewbox="0 0 16 16" width="15"><circle cx="6.5" cy="6.5" fill="none" r="4.6" stroke="currentColor" stroke-width="1.6"></circle><line stroke="currentColor" stroke-width="1.6" x1="10" x2="14.4" y1="10" y2="14.4"></line></svg></button>
 <p aria-live="polite" class="search-status" id="search-status" role="status"></p>
 </form>
-<a class="head-cv" href="assets/cv-mehdi-lafay.pdf" rel="noopener noreferrer" target="_blank">CV<span aria-hidden="true"> ↓</span></a>
+<a class="head-cv" href="assets/cv-mehdi-lafay-en.pdf" rel="noopener noreferrer" target="_blank">CV<span aria-hidden="true"> ↓</span></a>
 </header>
 <div class="shell">
 <aside aria-label="Contents and tools" class="sidebar" id="sidebar">
@@ -170,7 +177,7 @@
 <div class="side-tools">
 <p class="side-title">Tools</p>
 <ul>
-<li><a href="assets/cv-mehdi-lafay.pdf" rel="noopener noreferrer" target="_blank">CV (PDF, French)</a></li>
+<li><a href="assets/cv-mehdi-lafay-en.pdf" rel="noopener noreferrer" target="_blank">CV (PDF, French)</a></li>
 <li><a href="https://github.com/LAFAYMehdi" rel="noopener noreferrer" target="_blank">GitHub repositories ↗</a></li>
 <li><a href="https://uspv-judo.fr" rel="noopener noreferrer" target="_blank">uspv-judo.fr ↗</a></li>
 <li><a href="mailto:mehdi.lafay@edu.umlp.fr">Send an email</a></li>
@@ -210,10 +217,10 @@
 </picture>
 <figcaption>Mehdi Lafay, 2026. <button aria-pressed="false" class="portrait-toggle" data-archive="assets/img/portrait-archive.jpg" type="button">Previous portrait</button></figcaption>
 </figure>
-<table class="infobox-table"><tbody><tr><th scope="row">Profile</th><td>Full-stack web developer · Java</td></tr><tr><th scope="row">Based in</th><td>Belfort, France</td></tr><tr><th scope="row">Education</th><td><a href="#formation">BUT Informatique · third year</a><br>IUT Nord Franche-Comté</td></tr><tr><th scope="row">Languages</th><td>French · English B2 (Cambridge) · Chinese</td></tr><tr><th scope="row">Projects</th><td><a href="#uspv">USPV Judo</a> · <a href="#gp">GP Explorer</a> · <a href="#puissancex">PuissanceX</a></td></tr><tr><th scope="row">Links</th><td><a href="https://github.com/LAFAYMehdi" rel="noopener noreferrer" target="_blank">GitHub · LAFAYMehdi</a> · <a href="mailto:mehdi.lafay@edu.umlp.fr">Email</a> · <a href="assets/cv-mehdi-lafay.pdf" rel="noopener noreferrer" target="_blank">CV (PDF)</a></td></tr></tbody></table>
+<table class="infobox-table"><tbody><tr><th scope="row">Profile</th><td>Full-stack web developer · Java</td></tr><tr><th scope="row">Based in</th><td>Belfort, France</td></tr><tr><th scope="row">Education</th><td><a href="#formation">BUT Informatique · third year</a><br>IUT Nord Franche-Comté</td></tr><tr><th scope="row">Languages</th><td>French · English B2 (Cambridge) · Chinese</td></tr><tr><th scope="row">Projects</th><td><a href="#uspv">USPV Judo</a> · <a href="#gp">GP Explorer</a> · <a href="#puissancex">PuissanceX</a></td></tr><tr><th scope="row">Links</th><td><a href="https://github.com/LAFAYMehdi" rel="noopener noreferrer" target="_blank">GitHub · LAFAYMehdi</a> · <a href="mailto:mehdi.lafay@edu.umlp.fr">Email</a> · <a href="assets/cv-mehdi-lafay-en.pdf" rel="noopener noreferrer" target="_blank">CV (PDF)</a></td></tr></tbody></table>
 </aside><div class="profile-copy"><p class="lead"><strong>Mehdi Lafay</strong> is a <strong>third-year <span class="wl" title="Bachelor universitaire de technologie, a three-year French bachelor's degree in technology">BUT Informatique</span></strong> student (Bachelor of Technology in Computer Science), <em>Application development</em> track, at the <span class="wl" title="University institute of technology in Belfort, France">IUT Nord Franche-Comté</span> (Université Marie et Louis Pasteur). He specialises in <strong>full-stack web development</strong> and <strong>Java development</strong>.</p><p class="lead">He designed and deployed the <a href="#uspv">USPV Judo website and back office</a> as the sole developer, and continues to maintain them. His projects also include team-based web development, Java applications and a personal Football Manager mod.</p></div></div>
 <h2 id="oeuvres">Projects</h2>
-<ul class="project-index"><li><a href="#uspv">USPV Judo — live website</a></li><li><a href="#gp">GP Explorer — fictional university project</a></li><li><a href="#puissancex">PuissanceX — Java game</a></li><li><a href="#fm27">Football Manager — personal mod</a></li></ul>
+<ul class="project-index"><li><a href="#uspv">USPV Judo — live website</a></li><li><a href="#gp">GP Explorer — university application</a></li><li><a href="#puissancex">PuissanceX — Java game</a></li><li><a href="#fm27">Football Manager — personal mod</a></li></ul>
 <h3 id="uspv">USPV Judo — public website and management back office</h3><figure class="thumb thumb-right">
 <img alt="Top of the uspv-judo.fr home page: menu, announcement banner and pre-registration button" height="427" loading="lazy" sizes="(max-width: 820px) calc(100vw - 2rem), 336px" src="assets/img/uspv-site.webp" srcset="assets/img/uspv-site-480.webp 480w, assets/img/uspv-site-560.webp 560w, assets/img/uspv-site-720.webp 720w, assets/img/uspv-site.webp 960w" width="960">
 <figcaption>Home page of <a href="https://uspv-judo.fr" rel="noopener noreferrer" target="_blank">uspv-judo.fr</a>. Online pre-registration replaces the printable PDF form.</figcaption>
@@ -309,8 +316,8 @@
 <span class="visually-hidden">Mock advertising slot, no advertiser.</span>
 </div>
 </div><p><strong>Project tracking:</strong> a Gantt chart, burn-up data and a Trello export complete the specification and the architecture document. The <a href="https://lafaymehdi.github.io/portfolio-uspv-judo/" rel="noopener noreferrer" target="_blank">internship portfolio</a> (in French) details this evidence.</p></details>
-<h3 id="gp">GP Explorer — fictional university project</h3><figure class="thumb thumb-right"><img alt="GP Explorer ticketing page: festival pass and experience categories" height="405" loading="lazy" sizes="(max-width: 820px) calc(100vw - 2rem), 336px" src="assets/img/gp-billetterie-720.webp" srcset="assets/img/gp-billetterie-480.webp 480w, assets/img/gp-billetterie-560.webp 560w, assets/img/gp-billetterie-720.webp 720w, assets/img/gp-billetterie-960.webp 960w" width="720"><figcaption>Ticketing interface captured from the actual project running locally (fictional festival).</figcaption></figure>
-<p><strong>Objective : </strong>Manage ticketing, vendors and users for a fictional car festival.</p><p><strong>My role : </strong>Group lead of a team of five: translations, vendor interface, cart, Swagger documentation, accessibility and code quality.</p><p><strong>Outcome : </strong>Cart fixed at login and logout, API documentation completed, contrast and code quality improved.</p><p class="project-context"><strong>Fictional student project.</strong> It is not the official GP Explorer website and is not affiliated with its organisers.</p>
+<h3 id="gp">GP Explorer — university application</h3><figure class="thumb thumb-right"><img alt="GP Explorer ticketing page: festival pass and experience categories" height="405" loading="lazy" sizes="(max-width: 820px) calc(100vw - 2rem), 336px" src="assets/img/gp-billetterie-720.webp" srcset="assets/img/gp-billetterie-480.webp 480w, assets/img/gp-billetterie-560.webp 560w, assets/img/gp-billetterie-720.webp 720w, assets/img/gp-billetterie-960.webp 960w" width="720"><figcaption>Ticketing interface captured from the actual project running locally (fictional festival scenario).</figcaption></figure>
+<p><strong>Objective : </strong>Manage ticketing, vendors and users for a fictional car festival.</p><p><strong>My role : </strong>Group lead of a team of five: translations, vendor interface, cart, Swagger documentation, accessibility and code quality.</p><p><strong>Outcome : </strong>Cart fixed at login and logout, API documentation completed, contrast and code quality improved.</p><p class="project-context"><strong>Application built as a university project.</strong> The festival scenario is fictional: it is not the official GP Explorer website and is not affiliated with its organisers.</p>
 <details class="more project-detail"><summary data-hide="Hide" data-show="Show">See project details</summary><ul class="plainlist">
 <li>Login with three roles: administrator, vendor, user.</li>
 <li>Ticketing and cart, interface available in French, English and Spanish.</li>
@@ -353,6 +360,8 @@
 <li>A companion Python tool generates the game's player-search filters (<code>.fmf</code>) from their format, documented by hand.</li>
 </ul><p><strong>Partly validated:</strong> with an “Italian players only” rule applied to Bilbao, an Italian player completes a transfer while a non-Italian Basque player is refused. The region-based check (Liverpool and Merseyside) is at its first trials.</p><p><strong>Assessment:</strong> this project taught him to analyse a program and data formats without documentation, and to <strong>treat a result as settled only once it is proven in real conditions</strong>.</p><p class="private">Private repository (personal project): demo on request.</p><p><strong>Subject:</strong> a personal project, built alone since November 2026. In the management game <em>Football Manager 27</em>, only a few real clubs follow a local recruitment policy, such as Athletic Bilbao with Basque players. The mod lets any club apply this kind of rule: <strong>only players born or trained in a given region</strong> (region, department, county), or of a <strong>chosen nationality</strong>.</p></details>
 <h3 id="autres-projets">Other projects</h3>
+<h3 id="qrpur">QRPur.fr — QR code generator</h3><figure class="thumb thumb-right"><img alt="QRPur interface for creating and exporting a QR code" height="300" loading="lazy" src="assets/img/qrpur-480.webp" width="480"><figcaption>QRPur.fr, a personal project available online.</figcaption></figure><p><strong>Objective:</strong> Generate QR codes without an account or expiry date. <strong>Personal role:</strong> Development and maintenance of the service. <strong>Result:</strong> A live website with fourteen templates, SVG and PNG exports, and installation as a web application.</p><p class="links"><a href="https://qrpur.fr" rel="noopener noreferrer" target="_blank">Visit QRPur.fr</a></p>
+
 <h3 id="restaurant">A restaurant website, built in three days</h3><figure class="thumb thumb-right"><img alt="Anonymised restaurant website: navigation, food photograph and menu button" height="349" loading="lazy" sizes="(max-width: 820px) calc(100vw - 2rem), 336px" src="assets/img/restaurant-placeholder-720.webp" srcset="assets/img/restaurant-placeholder-480.webp 480w, assets/img/restaurant-placeholder-560.webp 560w, assets/img/restaurant-placeholder-720.webp 720w, assets/img/restaurant-placeholder-960.webp 960w" width="720"><figcaption>Actual website capture, with placeholders for the logo, name and town.</figcaption></figure>
 <p>Personal project (August 2026): build a website for an unnamed local restaurant in <strong>three days</strong>. <strong>WordPress / PHP</strong> theme and HTML demo with a filterable menu, booking and an open/closed indicator. The many late mobile fixes showed him the value of approving a mock-up first. Private repository.</p>
 <h3 id="vocodeur">Vocodeur du Pauvre — sound processing in Java</h3><figure class="thumb thumb-right">
@@ -484,7 +493,7 @@
 <p>Belfort, France · driving licence and own vehicle.</p>
 <p class="stage-actions">
 <a class="btn" href="mailto:mehdi.lafay@edu.umlp.fr?subject=Contact%20%E2%80%94%20Mehdi%20Lafay">Send an email</a>
-<a class="btn btn-secondary" href="assets/cv-mehdi-lafay.pdf" rel="noopener noreferrer" target="_blank">CV (PDF)</a>
+<a class="btn btn-secondary" href="assets/cv-mehdi-lafay-en.pdf" rel="noopener noreferrer" target="_blank">CV (PDF)</a>
 <button class="btn btn-secondary" data-action="copy-mail" type="button">Copy the address</button>
 </p>
 <p class="small">mehdi.lafay@edu.umlp.fr · <a href="https://github.com/LAFAYMehdi" rel="noopener noreferrer" target="_blank">github.com/LAFAYMehdi ↗</a></p>
@@ -572,7 +581,7 @@
 <p id="mentions">Text and portrait: © LAFAY Mehdi, 2026. The uspv-judo.fr screenshots show the USPV Judo club website, built during the internship.</p>
 <ul class="footer-links">
 <li><a href="#haut">Back to top</a></li>
-<li><a href="assets/cv-mehdi-lafay.pdf" rel="noopener noreferrer" target="_blank">CV (PDF)</a></li>
+<li><a href="assets/cv-mehdi-lafay-en.pdf" rel="noopener noreferrer" target="_blank">CV (PDF)</a></li>
 <li><a href="mailto:mehdi.lafay@edu.umlp.fr">Contact</a></li>
 <li><a href="#mentions">Legal notice</a></li>
 <li><a href="#confidentialite">Privacy</a></li>
@@ -583,8 +592,8 @@
 </footer>
 <a aria-label="Back to the top of the page" class="to-top" href="#haut" id="to-top">↑</a>
 <p aria-live="polite" class="toast" hidden id="toast" role="status"></p>
-<script defer src="assets/ads.min.js?v=38"></script>
-<script defer src="assets/app.min.js?v=39"></script>
+<script defer src="assets/ads.min.js?v=41"></script>
+<script defer src="assets/app.min.js?v=40"></script>
 <script defer src="assets/portrait-toggle.js"></script>
-<script defer src="assets/trace-viewer.js"></script></body>
+<script defer src="assets/trace-viewer.js?v=2"></script></body>
 </html>

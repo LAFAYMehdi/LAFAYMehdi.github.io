@@ -11,6 +11,7 @@
     formOpen: 'Write a message',
     formClose: 'Hide the form',
     cards: {
+      qrpur: 'QR codes: SVG / PNG, no expiry date.',
       restaurant: 'WordPress / PHP website built in three days.',
       vocodeur: 'Voice processing in Java, graded 20/20.',
       techspotlight: 'Eco-designed website, group lead.',
@@ -39,6 +40,7 @@
     formOpen: 'Écrire un message',
     formClose: 'Masquer le formulaire',
     cards: {
+      qrpur: 'QR codes : SVG / PNG, sans expiration.',
       restaurant: 'Site WordPress / PHP réalisé en trois jours.',
       vocodeur: 'Traitement de la voix en Java, noté 20/20.',
       techspotlight: 'Site éco-conçu, référent du groupe.',
