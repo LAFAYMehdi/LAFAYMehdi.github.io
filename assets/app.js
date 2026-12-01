@@ -401,17 +401,17 @@
       reset.disabled = true;
       formStatus.textContent = EN ? 'Sending…' : 'Envoi en cours…';
       var controller = new AbortController();
-      var timeout = setTimeout(function () { controller.abort(); }, 20000);
+      var timeout = setTimeout(function () { controller.abort(); }, 30000);
       var payload = {
+        access_key: '42ecbd69-86c8-4e2f-817b-578125a6de51',
         name: f.nom.value.trim(),
         email: f.courriel.value.trim(),
         organisation: f.organisme.value.trim(),
         message: f.message.value.trim(),
-        _subject: 'Portfolio — contact',
-        _honey: f.site.value,
-        _template: 'table'
+        subject: 'Portfolio — contact',
+        botcheck: f.site.value
       };
-      fetch('https://formsubmit.co/ajax/mehdi.lafay@edu.umlp.fr', {
+      fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(payload),
@@ -421,16 +421,11 @@
         return response.json();
       }).then(function (data) {
         if (data.success !== true && data.success !== 'true') throw new Error('Provider rejected submission');
-        var providerMessage = String(data.message || '');
-        if (/activat|confirm.*email|verify/i.test(providerMessage)) {
-          formStatus.textContent = EN ? 'The recipient address still needs activation. Please use the direct email link.' : 'L’adresse destinataire doit encore être activée. Utilisez le lien de courriel direct.';
-          return;
-        }
         contact.reset();
         formStatus.textContent = EN ? 'Your message has been accepted by the sending service. Thank you!' : 'Votre message a été pris en charge par le service d’envoi. Merci !';
       }).catch(function (error) {
         formStatus.textContent = error.name === 'AbortError'
-          ? (EN ? 'No confirmation received. Your text is preserved; delivery is uncertain. You can contact Mehdi directly by email.' : 'Aucune confirmation reçue. Votre texte est conservé ; l’envoi reste incertain. Vous pouvez contacter Mehdi directement par courriel.')
+          ? (EN ? 'No confirmation received: the sending service is slow, so your message may still arrive. Your text is preserved. To be sure, write directly to mehdi.lafay@edu.umlp.fr.' : 'Aucune confirmation reçue : le service d’envoi est lent, votre message peut donc arriver quand même. Votre texte est conservé. Pour être sûr, écrivez directement à mehdi.lafay@edu.umlp.fr.')
           : (EN ? 'Sending failed. Your text is preserved. Please try again or use the direct email link.' : 'L’envoi a échoué. Votre texte est conservé. Réessayez ou utilisez le lien de courriel direct.');
       }).finally(function () {
         clearTimeout(timeout);
