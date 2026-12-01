@@ -96,9 +96,9 @@
 
  @media screen and (width<=560px){#competences~.table-scroll .wikitable{font-size:1rem}#competences~.table-scroll .wikitable tbody td+td{font-size:.875rem;line-height:1.5}}.brand-monogram{width:2.25rem;height:2.25rem;flex:none}
 
-@media(width<=520px){.wordmark{gap:.4rem}.brand-monogram{width:2rem;height:2rem}.wordmark-text{font-size:1.1rem}.wordmark-text small{font-size:.65rem}}.brand-lockup{display:flex;flex-direction:column;align-items:flex-start;gap:.1rem}.brand-logo{display:block;width:12rem;height:auto}.brand-lockup small{padding-left:3.05rem;font:400 .7rem var(--sans);color:var(--text-soft)}.trace-enlarge::after{content:"";position:absolute;inset:0;border:2px solid transparent;pointer-events:none;transition:border-color .2s ease}.trace-enlarge:hover::after,.trace-enlarge:focus-visible::after{border-color:var(--link)}.trace-enlarge-hint svg{width:1rem;height:1rem;flex:none}
+@media(width<=520px){.wordmark{gap:.4rem}.brand-monogram{width:2rem;height:2rem}.wordmark-text{font-size:1.1rem}.wordmark-text small{font-size:.65rem}}.brand-lockup{position:relative;display:block}.brand-logo{display:block;width:12rem;height:auto}.brand-lockup small{position:absolute;left:28%;bottom:0;padding:0;font:400 .7rem/1 var(--sans);color:var(--text-soft);white-space:nowrap}.trace-enlarge::after{content:"";position:absolute;inset:0;border:2px solid transparent;pointer-events:none;transition:border-color .2s ease}.trace-enlarge:hover::after,.trace-enlarge:focus-visible::after{border-color:var(--link)}.trace-enlarge-hint svg{width:1rem;height:1rem;flex:none}
 
-@media(width<=520px){.brand-logo{width:10.3rem}.brand-lockup small{padding-left:2.6rem;font-size:.65rem}}
+@media(width<=520px){.brand-logo{width:10.3rem}.brand-lockup small{font-size:.65rem}}
 
 @media(hover:none){.trace-enlarge-hint{opacity:1}.trace-enlarge:active::after{border-color:var(--link)}}
 
@@ -209,16 +209,16 @@
 <p class="seeking"><strong>Next step: a web development internship at Eiffage Énergie Systèmes, from 11 January to 30 April 2027.</strong></p>
 <h2 id="a-propos">About</h2>
 <div class="profile-group"><aside aria-label="Profile card" class="infobox">
-<p class="infobox-title">Mehdi Lafay</p>
+<p class="infobox-title">Profile</p>
 <figure class="infobox-photo">
 <picture>
 <source srcset="assets/img/mehdi-320.webp?v=4" type="image/webp">
 <img alt="Portrait of Mehdi Lafay" height="379" src="assets/img/mehdi-320.jpg?v=4" width="320">
 </picture>
-<figcaption>Mehdi Lafay, 2026. <button aria-pressed="false" class="portrait-toggle" data-archive="assets/img/portrait-archive.jpg" type="button">Previous portrait</button></figcaption>
+<figcaption>2026 · <button aria-pressed="false" class="portrait-toggle" data-archive="assets/img/portrait-archive.jpg" type="button">Previous portrait</button></figcaption>
 </figure>
 <table class="infobox-table"><tbody><tr><th scope="row">Profile</th><td>Full-stack web developer · Java</td></tr><tr><th scope="row">Based in</th><td>Belfort, France</td></tr><tr><th scope="row">Education</th><td><a href="#formation">BUT Informatique · third year</a><br>IUT Nord Franche-Comté</td></tr><tr><th scope="row">Languages</th><td>French · English B2 (Cambridge) · Chinese</td></tr><tr><th scope="row">Projects</th><td><a href="#uspv">USPV Judo</a> · <a href="#gp">GP Explorer</a> · <a href="#puissancex">PuissanceX</a></td></tr><tr><th scope="row">Links</th><td><a href="https://github.com/LAFAYMehdi" rel="noopener noreferrer" target="_blank">GitHub · LAFAYMehdi</a> · <a href="mailto:mehdi.lafay@edu.umlp.fr">Email</a> · <a href="assets/cv-mehdi-lafay-en.pdf" rel="noopener noreferrer" target="_blank">CV (PDF)</a></td></tr></tbody></table>
-</aside><div class="profile-copy"><p class="lead"><strong>Mehdi Lafay</strong> is a <strong>third-year <span class="wl" title="Bachelor universitaire de technologie, a three-year French bachelor's degree in technology">BUT Informatique</span></strong> student (Bachelor of Technology in Computer Science), <em>Application development</em> track, at the <span class="wl" title="University institute of technology in Belfort, France">IUT Nord Franche-Comté</span> (Université Marie et Louis Pasteur). He specialises in <strong>full-stack web development</strong> and <strong>Java development</strong>.</p><p class="lead">He designed and deployed the <a href="#uspv">USPV Judo website and back office</a> as the sole developer, and continues to maintain them. His projects also include team-based web development, Java applications and a personal Football Manager mod.</p></div></div>
+</aside><div class="profile-copy"><p class="lead">A <strong>third-year <span class="wl" title="Bachelor universitaire de technologie, a three-year French bachelor's degree in technology">BUT Informatique</span></strong> student (Bachelor of Technology in Computer Science), <em>Application development</em> track, at the <span class="wl" title="University institute of technology in Belfort, France">IUT Nord Franche-Comté</span> (Université Marie et Louis Pasteur). He specialises in <strong>full-stack web development</strong> and <strong>Java development</strong>.</p><p class="lead">He designed and deployed the <a href="#uspv">USPV Judo website and back office</a> as the sole developer, and continues to maintain them. His projects also include team-based web development, Java applications and a personal Football Manager mod.</p></div></div>
 <h2 id="oeuvres">Projects</h2>
 <ul class="project-index"><li><a href="#uspv">USPV Judo — live website</a></li><li><a href="#gp">GP Explorer — university application</a></li><li><a href="#puissancex">PuissanceX — Java game</a></li><li><a href="#fm27">Football Manager — personal mod</a></li></ul>
 <h3 id="uspv">USPV Judo — public website and management back office</h3><figure class="thumb thumb-right">
@@ -377,7 +377,7 @@
 <h2 id="biographie">Background</h2>
 <h3 id="formation">Education</h3>
 <p>After a general <span class="wl" title="French secondary-school diploma">baccalauréat</span> in 2024 (majors in <strong>computer science</strong> and <strong>English language and literature</strong>; options in further mathematics and Chinese as a third language), he joins the <strong>BUT Informatique</strong> at the IUT Nord Franche-Comté. He obtains the <span class="wl" title="Diplôme universitaire de technologie, awarded after two years">DUT</span> in 2026 and is now in his third year, dedicated to projects and the BUT degree internship.</p>
-<h3 id="stage-2027">BUT degree internship (2027)</h3>
+<h3 id="stage-2027">Final-year internship — upcoming (2027)</h3>
 <p>From <strong>11 January to 30 April 2027</strong>, he will undertake his BUT degree internship at <strong>Eiffage Énergie Systèmes</strong> (Nuclear, Innovation &amp; Digital unit, Mulhouse). <strong>Subject:</strong> building a <strong>web application</strong> to improve productivity, with <strong>indicators</strong> on the data and design meetings with the client.</p>
 <h3 id="perso">Personal projects</h3>
 <p>Outside his degree, he maintains <a href="https://qrpur.fr" rel="noopener noreferrer" target="_blank"><strong>QRPur.fr</strong> ↗</a>, a free QR code generator with no expiry date (fourteen templates, SVG and PNG export, installable as an app). He also develops <strong>NavyLauncher</strong>, a minimal Android home screen in Kotlin, and runs a <strong>personal server</strong> on Proxmox hosting about thirty services behind a reverse proxy with certificates.</p>
@@ -487,9 +487,9 @@
 <p class="visually-hidden">Mock slots, no advertiser.</p>
 </section>
 <h2 id="contact">Contact</h2>
-<p>For an opportunity or a technical question, send a message using this form or contact Mehdi directly by email.</p>
+<p>For an opportunity or a technical question, send a message using this form or use the direct email link.</p>
 <div class="stage-box">
-<p class="stage-title">Mehdi Lafay — BUT Informatique student</p>
+<p class="stage-title">Discuss a project</p>
 <p>Belfort, France · driving licence and own vehicle.</p>
 <p class="stage-actions">
 <a class="btn" href="mailto:mehdi.lafay@edu.umlp.fr?subject=Contact%20%E2%80%94%20Mehdi%20Lafay">Send an email</a>
